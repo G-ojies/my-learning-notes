@@ -129,3 +129,4 @@
 - Nov 16: Researched Ark protocol and virtual UTXO (vUTXO) state pools. Evaluated asynchronous off-chain payments through untrusted ASPs without liquidity lockups.
 - Nov 19: Researched BitVM2 optimistic computation verification. Evaluated permissionless fraud proofs and SNARK verifier chunking over Bitcoin Script.
 - Nov 20: Researched BitVM2 optimistic computation verification. Evaluated permissionless fraud proofs and SNARK verifier chunking over Bitcoin Script.
+- Nov 18: Finalized Ark vUTXO pool expiry timelock analysis and OP_CAT witness stack bounds.
