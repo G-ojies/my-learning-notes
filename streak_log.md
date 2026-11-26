@@ -131,3 +131,4 @@
 - Nov 20: Researched BitVM2 optimistic computation verification. Evaluated permissionless fraud proofs and SNARK verifier chunking over Bitcoin Script.
 - Nov 18: Finalized Ark vUTXO pool expiry timelock analysis and OP_CAT witness stack bounds.
 - Nov 24: Researched Cross-Input Signature Aggregation (CISA) and Schnorr half-aggregation protocols. Evaluated blockspace savings and CoinJoin fee-reduction incentives.
+- Nov 26: Researched Utreexo dynamic hash-based accumulators. Evaluated Merkle forest inclusion proofs to eliminate local UTXO set storage bottlenecks.
