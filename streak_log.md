@@ -133,3 +133,4 @@
 - Nov 24: Researched Cross-Input Signature Aggregation (CISA) and Schnorr half-aggregation protocols. Evaluated blockspace savings and CoinJoin fee-reduction incentives.
 - Nov 26: Researched Utreexo dynamic hash-based accumulators. Evaluated Merkle forest inclusion proofs to eliminate local UTXO set storage bottlenecks.
 - Nov 27: Researched Utreexo dynamic hash-based accumulators. Evaluated Merkle forest inclusion proofs to eliminate local UTXO set storage bottlenecks.
+- Dec 02: Researched Bitcoin Core developers' accelerated post-quantum cryptography roadmap. Analyzed Shor's algorithm exposure on reused elliptic-curve public keys and quantum-resistant output commitments.
