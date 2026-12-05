@@ -135,3 +135,4 @@
 - Nov 27: Researched Utreexo dynamic hash-based accumulators. Evaluated Merkle forest inclusion proofs to eliminate local UTXO set storage bottlenecks.
 - Dec 02: Researched Bitcoin Core developers' accelerated post-quantum cryptography roadmap. Analyzed Shor's algorithm exposure on reused elliptic-curve public keys and quantum-resistant output commitments.
 - Dec 03: Researched Bitcoin Core developers' accelerated post-quantum cryptography roadmap. Analyzed Shor's algorithm exposure on reused elliptic-curve public keys and quantum-resistant output commitments.
+- Dec 05: Researched BIP-360 (Pay-to-Merkle-Root) and opt-in post-quantum signature proposals discussed on Delving Bitcoin. Evaluated removing the vulnerable Taproot key-path spend in favor of quantum-safe script-tree commitments.
