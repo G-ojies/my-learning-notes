@@ -137,3 +137,4 @@
 - Dec 03: Researched Bitcoin Core developers' accelerated post-quantum cryptography roadmap. Analyzed Shor's algorithm exposure on reused elliptic-curve public keys and quantum-resistant output commitments.
 - Dec 05: Researched BIP-360 (Pay-to-Merkle-Root) and opt-in post-quantum signature proposals discussed on Delving Bitcoin. Evaluated removing the vulnerable Taproot key-path spend in favor of quantum-safe script-tree commitments.
 - Dec 08: Researched the Delving Bitcoin post-quantum proposal utilizing SHRINCS hash-based signatures and soft-fork tripwires to disable vulnerable elliptic-curve spending paths.
+- Dec 09: Researched the Delving Bitcoin post-quantum proposal utilizing SHRINCS hash-based signatures and soft-fork tripwires to disable vulnerable elliptic-curve spending paths.
