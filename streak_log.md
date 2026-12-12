@@ -138,3 +138,4 @@
 - Dec 05: Researched BIP-360 (Pay-to-Merkle-Root) and opt-in post-quantum signature proposals discussed on Delving Bitcoin. Evaluated removing the vulnerable Taproot key-path spend in favor of quantum-safe script-tree commitments.
 - Dec 08: Researched the Delving Bitcoin post-quantum proposal utilizing SHRINCS hash-based signatures and soft-fork tripwires to disable vulnerable elliptic-curve spending paths.
 - Dec 09: Researched the Delving Bitcoin post-quantum proposal utilizing SHRINCS hash-based signatures and soft-fork tripwires to disable vulnerable elliptic-curve spending paths.
+- Dec 12: Researched BIP-361 (Post-Quantum Migration and Legacy Signature Sunset). Analyzed Phase A address deprecation and Phase B rescue protocols.
