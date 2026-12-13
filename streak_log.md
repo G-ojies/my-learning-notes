@@ -139,3 +139,4 @@
 - Dec 08: Researched the Delving Bitcoin post-quantum proposal utilizing SHRINCS hash-based signatures and soft-fork tripwires to disable vulnerable elliptic-curve spending paths.
 - Dec 09: Researched the Delving Bitcoin post-quantum proposal utilizing SHRINCS hash-based signatures and soft-fork tripwires to disable vulnerable elliptic-curve spending paths.
 - Dec 12: Researched BIP-361 (Post-Quantum Migration and Legacy Signature Sunset). Analyzed Phase A address deprecation and Phase B rescue protocols.
+- Dec 13: Researched BIP-361 (Post-Quantum Migration and Legacy Signature Sunset). Analyzed Phase A address deprecation and Phase B rescue protocols.
