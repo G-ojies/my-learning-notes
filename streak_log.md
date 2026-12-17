@@ -142,3 +142,4 @@
 - Dec 13: Researched BIP-361 (Post-Quantum Migration and Legacy Signature Sunset). Analyzed Phase A address deprecation and Phase B rescue protocols.
 - Dec 14: Researched BIP-361 (Post-Quantum Migration and Legacy Signature Sunset). Analyzed Phase A address deprecation and Phase B rescue protocols.
 - Dec 15: Researched BIP-361 (Post-Quantum Migration and Legacy Signature Sunset). Analyzed Phase A address deprecation and Phase B rescue protocols.
+- Dec 17: Evaluated community pushback against forced automatic tripwires and mandatory curve migrations ahead of revised PQC proposals.
