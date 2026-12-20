@@ -144,3 +144,4 @@
 - Dec 15: Researched BIP-361 (Post-Quantum Migration and Legacy Signature Sunset). Analyzed Phase A address deprecation and Phase B rescue protocols.
 - Dec 17: Evaluated community pushback against forced automatic tripwires and mandatory curve migrations ahead of revised PQC proposals.
 - Dec 18: Evaluated community pushback against forced automatic tripwires and mandatory curve migrations ahead of revised PQC proposals.
+- Dec 20: Documented Waystone vs. P2MR compatibility matrices and user opt-in migration pathways.
