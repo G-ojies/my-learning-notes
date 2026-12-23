@@ -146,3 +146,4 @@
 - Dec 18: Evaluated community pushback against forced automatic tripwires and mandatory curve migrations ahead of revised PQC proposals.
 - Dec 20: Documented Waystone vs. P2MR compatibility matrices and user opt-in migration pathways.
 - Dec 22: Logged bipartisan US House Financial Services/Intelligence letter to 48 trade groups urging PQC migration. Tracked Delving Bitcoin Hashstone thread (196 posts, 37 participants) debating standalone secp256k1 in P2MR.
+- Dec 23: Analyzed Waystone key-type prefix reserved-bit debate (anyone-can-spend penalty for premature use) and reviewed updated quantum-computing timeline assessments.
