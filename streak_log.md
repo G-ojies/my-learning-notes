@@ -149,3 +149,4 @@
 - Dec 23: Analyzed Waystone key-type prefix reserved-bit debate (anyone-can-spend penalty for premature use) and reviewed updated quantum-computing timeline assessments.
 - Dec 25: Reviewed Bitcoin Core PR #35878 (inv deduplication) and backports PR #36892 (31.x) / PR #36893 (30.x) mitigating CVE-2026-117348 duplicate orphan announcement stalls.
 - Dec 27: Reviewed Grayscale's four-step Bitcoin post-quantum transition framework (~5.6M BTC / ~28% exposed supply remaining) ahead of the January 2027 BIP draft package.
+- Dec 31: Logged Waystone developer compromise allowing standalone secp256k1 alongside post-quantum cryptography, narrowing the gap with Hashstone ahead of the end-of-January 2027 BIP draft target.
